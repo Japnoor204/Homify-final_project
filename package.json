@@ -1,0 +1,23 @@
+{
+  "name": "flatsyns-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Homify root runner for Backend, frontend, and desktop-app",
+  "scripts": {
+    "dev": "concurrently -n BACKEND,FRONTEND,DESKTOP -c green,cyan,magenta \"npm --prefix Backend run dev\" \"npm --prefix frontend start\" \"wait-on tcp:5000 tcp:4000 && npm --prefix desktop-app start\"",
+    "dev:web": "concurrently -n BACKEND,WEB -c green,cyan \"npm --prefix Backend run dev\" \"npx serve -s frontend/web -l 5173\"",
+    "dev:backend": "npm --prefix Backend run dev",
+    "dev:frontend": "npm --prefix frontend start",
+    "dev:desktop": "npm --prefix desktop-app start",
+    "install:all": "npm --prefix Backend install && npm --prefix frontend install && npm --prefix desktop-app install",
+    "start:backend": "npm --prefix Backend start",
+    "start:frontend": "npm --prefix frontend start",
+    "start:desktop": "npm --prefix desktop-app start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0",
+    "serve": "^14.2.3"
+  }
+}
+

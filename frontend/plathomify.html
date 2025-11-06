@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>homify - Verified Rentals for Bachelors</title>
+    <link rel="stylesheet" href="homify.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-home"></i>
+                <span>homify</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#cities" class="nav-link">Cities</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="nav-btn" onclick="window.location.href='flatsyns_login.html'">Login</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find a Flat, 
+                    <span class="highlight">Not a Fight</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Verified flats. Hassle-free renting. Perfect for bachelors moving to new cities.
+                </p>
+                <div class="hero-search">
+                    <div class="search-box">
+                        <div class="search-input">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <input type="text" placeholder="Enter city name">
+                        </div>
+                        <div class="search-input">
+                            <i class="fas fa-rupee-sign"></i>
+                            <select>
+                                <option>Budget</option>
+                                <option>₹5K - ₹10K</option>
+                                <option>₹10K - ₹15K</option>
+                                <option>₹15K - ₹20K</option>
+                                <option>₹20K+</option>
+                            </select>
+                        </div>
+                        <div class="search-input">
+                            <i class="fas fa-bed"></i>
+                            <select>
+                                <option>Flat Type</option>
+                                <option>1 BHK</option>
+                                <option>2 BHK</option>
+                                <option>PG/Hostel</option>
+                                <option>Studio</option>
+                            </select>
+                        </div>
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                            Search Flats
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Bachelors</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Cities</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Verified</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <button class="cta-btn" onclick="window.location.href='flatsyns_login.html'">
+                        <i class="fas fa-rocket"></i>
+                        Get Started
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <div class="card-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Verified Flat</span>
+                    </div>
+                    <div class="card-content">
+                        <h4>Modern 1 BHK</h4>
+                        <p>₹12,000/month</p>
+                        <div class="verification-badges">
+                            <span class="badge"><i class="fas fa-video"></i> Video KYC</span>
+                            <span class="badge"><i class="fas fa-check-circle"></i> Pre-verified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Mission Section -->
+    <section class="problem-mission">
+        <div class="container">
+            <div class="problem-section">
+                <h2>The Bachelor's Housing Struggle</h2>
+                <div class="problems-grid">
+                    <div class="problem-card">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Unverified Properties</h3>
+                        <p>Fake listings and misleading photos waste your time and money.</p>
+                    </div>
+                    <div class="problem-card">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Broker Hassles</h3>
+                        <p>High commissions, hidden charges, and endless negotiations.</p>
+                    </div>
+                    <div class="problem-card">
+                        <i class="fas fa-file-contract"></i>
+                        <h3>Complex Paperwork</h3>
+                        <p>Confusing rental agreements and legal formalities.</p>
+                    </div>
+                    <div class="problem-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Safety Concerns</h3>
+                        <p>Unsafe neighborhoods and unreliable landlords.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mission-section">
+                <h2>Our Mission</h2>
+                <p class="mission-text">
+                    We're here to make your transition to a new city smooth and stress-free. 
+                    Plathomify ensures every flat is verified, every landlord is reliable, 
+                    and every rental process is transparent.
+                </p>
+                <div class="mission-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-video"></i>
+                        <span>Video KYC Verification</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-handshake"></i>
+                        <span>Zero Broker Fee</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-file-signature"></i>
+                        <span>Digital Agreements</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p class="section-subtitle">Get your perfect flat in just 4 simple steps</p>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Search</h3>
+                    <p>Browse verified flats by city, budget, and preferences. Filter by amenities and location.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Verify</h3>
+                    <p>Watch video tours and check verification badges. All properties are pre-inspected by our team.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Book</h3>
+                    <p>Pay security deposit online. Sign digital rental agreement instantly. No hidden charges.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Move In</h3>
+                    <p>Get keys and move in hassle-free. Our support team ensures smooth transition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Safety Section -->
+    <section class="trust-safety">
+        <div class="container">
+            <h2>Trust & Safety</h2>
+            <p class="section-subtitle">Your safety is our priority</p>
+            <div class="safety-grid">
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video KYC Process</h3>
+                    <p>Every property undergoes video verification. Our team conducts virtual tours and documents all details.</p>
+                    <ul>
+                        <li>360° property walkthrough</li>
+                        <li>Neighborhood safety check</li>
+                        <li>Landlord verification</li>
+                        <li>Document verification</li>
+                    </ul>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Inspection Criteria</h3>
+                    <p>Comprehensive checklist ensures quality and safety standards.</p>
+                    <ul>
+                        <li>Structural safety assessment</li>
+                        <li>Water and electricity check</li>
+                        <li>Security system verification</li>
+                        <li>Compliance with local laws</li>
+                    </ul>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance for any issues or concerns.</p>
+                    <ul>
+                        <li>Instant chat support</li>
+                        <li>Emergency helpline</li>
+                        <li>Maintenance requests</li>
+                        <li>Dispute resolution</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>Success Stories</h2>
+            <p class="section-subtitle">What our users say about Plathomify</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://via.placeholder.com/60" alt="User" class="user-avatar">
+                        <div class="user-info">
+                            <h4>Rahul Sharma</h4>
+                            <span>Software Engineer, Bangalore</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p>"Moving to Bangalore for my first job was stressful, but Plathomify made it so easy. Found a verified flat in 2 days, and the video tour saved me from visiting multiple properties."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://via.placeholder.com/60" alt="User" class="user-avatar">
+                        <div class="user-info">
+                            <h4>Priya Patel</h4>
+                            <span>MBA Student, Mumbai</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p>"As a student, I was worried about finding safe accommodation. Plathomify's verification process gave me confidence. The digital agreement was super convenient!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://via.placeholder.com/60" alt="User" class="user-avatar">
+                        <div class="user-info">
+                            <h4>Amit Kumar</h4>
+                            <span>Intern, Delhi</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p>"Zero broker fee and transparent pricing - exactly what I needed for my internship. The support team helped me throughout the process."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cities Section -->
+    <section id="cities" class="cities">
+        <div class="container">
+            <h2>Popular Cities</h2>
+            <p class="section-subtitle">Find verified flats in your preferred city</p>
+            <div class="cities-grid">
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Mumbai">
+                    </div>
+                    <div class="city-content">
+                        <h3>Mumbai</h3>
+                        <p>2,500+ verified flats</p>
+                        <span class="city-price">₹8K - ₹25K</span>
+                    </div>
+                </div>
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Bangalore">
+                    </div>
+                    <div class="city-content">
+                        <h3>Bangalore</h3>
+                        <p>3,200+ verified flats</p>
+                        <span class="city-price">₹6K - ₹20K</span>
+                    </div>
+                </div>
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Delhi">
+                    </div>
+                    <div class="city-content">
+                        <h3>Delhi</h3>
+                        <p>2,800+ verified flats</p>
+                        <span class="city-price">₹7K - ₹22K</span>
+                    </div>
+                </div>
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Hyderabad">
+                    </div>
+                    <div class="city-content">
+                        <h3>Hyderabad</h3>
+                        <p>1,900+ verified flats</p>
+                        <span class="city-price">₹5K - ₹18K</span>
+                    </div>
+                </div>
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Pune">
+                    </div>
+                    <div class="city-content">
+                        <h3>Pune</h3>
+                        <p>1,600+ verified flats</p>
+                        <span class="city-price">₹5K - ₹16K</span>
+                    </div>
+                </div>
+                <div class="city-card">
+                    <div class="city-image">
+                        <img src="https://via.placeholder.com/300x200" alt="Chennai">
+                    </div>
+                    <div class="city-content">
+                        <h3>Chennai</h3>
+                        <p>1,400+ verified flats</p>
+                        <span class="city-price">₹6K - ₹19K</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Support -->
+    <div class="chat-widget">
+        <div class="chat-button" id="chatButton">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-header">
+                <h4>Plathomify Support</h4>
+                <button class="close-chat" id="closeChat">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages">
+                <div class="message bot">
+                    <p>Hi! Need help finding your perfect flat? I'm here to assist you! 🏠</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message..." id="chatInput">
+                <button id="sendMessage">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>Plathomify</span>
+                    </div>
+                    <p>Verified flats. Hassle-free renting. Perfect for bachelors moving to new cities.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#cities">Cities</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91 9696730769</p>
+                        <p><i class="fas fa-envelope"></i> support@homify.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Greater Noida
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Plathomify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="plathomify.js"></script>
+</body>
+</html> 

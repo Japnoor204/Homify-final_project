@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Homify</title>
+  <link rel="stylesheet" href="flatsyns_login.css">
+  <style>
+    .register-card {
+      max-width: 370px;
+      margin: 7vh auto 0 auto;
+      background: #232946;
+      border-radius: 24px;
+      box-shadow: 0 8px 32px rgba(30, 40, 80, 0.28);
+      padding: 2.5rem 2rem 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .register-form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    .register-btn {
+      margin-top: 0.5rem;
+      padding: 0.8rem 0;
+      background: linear-gradient(90deg, #eebbc3 0%, #b8c1ec 100%);
+      color: #232946;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #232946;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .register-btn:hover {
+      background: linear-gradient(90deg, #b8c1ec 0%, #eebbc3 100%);
+      transform: translateY(-2px) scale(1.03);
+    }
+    .register-message {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 1rem;
+      min-height: 1.2em;
+      color: #eebbc3;
+    }
+    .back-login {
+      display: block;
+      margin: 1.2rem auto 0 auto;
+      text-align: center;
+      color: #b8c1ec;
+      font-size: 1.08rem;
+      font-weight: 600;
+      text-decoration: none;
+      background: #232946;
+      border: 1.5px solid #b8c1ec;
+      border-radius: 8px;
+      padding: 0.7rem 0;
+      width: 100%;
+      box-shadow: 0 2px 8px #232946;
+      transition: background 0.2s, color 0.2s, border 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+    .back-login:hover {
+      background: #eebbc3;
+      color: #232946;
+      border: 1.5px solid #eebbc3;
+      transform: translateY(-2px) scale(1.03);
+    }
+  </style>
+</head>
+<body>
+  <div class="register-card">
+    <div class="logo" style="margin-bottom:1.5rem;">Homify</div>
+    <form class="register-form" id="register-form">
+      <label for="reg-email">Email</label>
+      <input type="email" id="reg-email" name="email" required>
+      <label for="reg-password">Password</label>
+      <input type="password" id="reg-password" name="password" required>
+      <button type="submit" class="register-btn">Register</button>
+    </form>
+    <div class="register-message" id="register-message"></div>
+    <a href="flatsyns_login.html" class="back-login">Back to Login</a>
+  </div>
+  <script>
+    const API_BASE = 'http://localhost:5000';
+    const registerForm = document.getElementById('register-form');
+    const registerMessage = document.getElementById('register-message');
+    registerForm.onsubmit = async (e) => {
+      e.preventDefault();
+      registerMessage.textContent = 'Registering...';
+      const email = document.getElementById('reg-email').value;
+      const password = document.getElementById('reg-password').value;
+      try {
+        const res = await fetch(`${API_BASE}/api/auth/register`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'include',
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (data.success) {
+          registerMessage.textContent = 'Registration successful! Redirecting to Plathomify...';
+          setTimeout(() => { window.location.href = 'plathomify.html'; }, 1200);
+        } else {
+          if (data.error && data.error.includes('exists')) {
+            registerMessage.textContent = 'Email already registered. Please log in or use another email.';
+          } else {
+            registerMessage.textContent = data.error || 'Registration failed.';
+          }
+        }
+      } catch (err) {
+        registerMessage.textContent = 'Registration failed. Try again.';
+      }
+    };
+  </script>
+</body>
+</html> 

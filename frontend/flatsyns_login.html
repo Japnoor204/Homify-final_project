@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homify Login</title>
+  <link rel="stylesheet" href="flatsyns_login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background">
+    <!-- Animated skyline and floating keys/flats will be styled in CSS -->
+    <div class="skyline"></div>
+    <div class="floating-keys"></div>
+  </div>
+  <div class="login-card">
+    <div class="logo-container">
+      <!-- Placeholder for Homify logo -->
+      <div class="logo">Homify</div>
+    </div>
+    <form class="login-form">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      <button type="submit" class="login-btn">Login</button>
+      <a href="#" class="forgot-password">Forgot password?</a>
+      <div class="divider"><span>or</span></div>
+       <a href="register.html" class="create-account">Create Account</a>
+    </form>
+  </div>
+  <div id="register-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span class="close" id="close-register">&times;</span>
+      <h2>Create Account</h2>
+      <form id="register-form">
+        <label for="reg-email">Email</label>
+        <input type="email" id="reg-email" name="email" required>
+        <label for="reg-password">Password</label>
+        <input type="password" id="reg-password" name="password" required>
+        <button type="submit" class="login-btn">Register</button>
+      </form>
+      <div id="register-message"></div>
+    </div>
+  </div>
+  <div id="login-message"></div>
+  <script src="flatsyns_login.js"></script>
+</body>
+</html> 
